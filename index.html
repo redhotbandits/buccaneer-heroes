@@ -913,6 +913,54 @@ background-color: rgba(10, 31, 46, 0.65);
 
 
 
+
+
+
+/* Hero text and cover art side-by-side */
+.hero-intro {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-intro-text {
+  min-width: 0;
+}
+
+.hero-cover {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+/* Stack vertically on mobile */
+@media (max-width: 900px) {
+  .hero-intro {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero-cover {
+    max-width: 320px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 </style>
 
 
@@ -1225,25 +1273,39 @@ Reputation adds another strategic layer, particularly because it is tied to Duel
    
 
 
- <p class="feature-text">
-Buccaneer Heroes combines the convenience of print-and-play with the depth of a premium tabletop experience... without the premium price tag or complicated rules! Just print two A4  sheets per player, open one PDF, and play a quick, epic pirate game – <b>no assembly required!</b><br>
+
+<div class="hero-intro">
 
 
+  <div class="hero-intro-text">
+
+    <p class="feature-text">
+      Buccaneer Heroes combines the convenience of print-and-play with the depth of a premium tabletop experience... without the premium price tag or complicated rules! Just print two A4 sheets per player, open one PDF, and play a quick, epic pirate game – <b>no assembly required!</b>
     </p>
 
-<br>
+    <br>
 
+    <img src="discount-logo.png" alt="35% discount image">
 
- <img src="discount-logo.png" alt="35% discount image"><br><br><br>
+    <br><br><br>
 
+    <p class="subtitle hero-quote">
+      <a href="https://www.kickstarter.com/projects/redhotbandits/buccaneer-heroes"
+         target="_blank" style="color: #e8c670;">
+        <b>BACK OUR KICKSTARTER</b>
+      </a>. The First Edition features AI illustration placeholders. Get it now at <b>35% off</b> and receive the <b>Second Edition</b> with human art for <b>free</b> as soon as it comes out!
+    </p>
 
+  </div>
 
+  <!-- RIGHT: New cover art -->
+  <div class="hero-cover-wrapper">
+    <img src="Cover-Art.jpg"
+         alt="Buccaneer Heroes board game cover art"
+         class="hero-cover">
+  </div>
 
-
-<br>
-    <p class="subtitle hero-quote"><a href="https://www.kickstarter.com/projects/redhotbandits/buccaneer-heroes"
-   target="_blank" style="color: #e8c670;"><b>BACK OUR KICKSTARTER</b></a>. The First Edition features AI illustration placeholders. Get it now at <b>35% off</b> and receive the <b>Second Edition</b> with human art for <b>free</b> as soon as it comes out!</p>
-
+</div>
 
 
 <h2 class="section-title">A Sandbox Tabletop RPG</h2>
